@@ -1,0 +1,38 @@
+{
+ "id": "/promptify/",
+ "name": "Promptify AI",
+ "short_name": "Promptify",
+ "description": "Discover AI photo styles and copy ready-to-use prompts.",
+ "start_url": "/promptify/",
+ "scope": "/promptify/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#17151d",
+ "theme_color": "#17151d",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
